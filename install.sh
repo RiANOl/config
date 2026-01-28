@@ -2,6 +2,7 @@
 
 set -euo pipefail
 setopt NULL_GLOB
+setopt GLOB_DOTS
 
 cd "$(dirname "$0")"
 
