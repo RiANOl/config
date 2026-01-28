@@ -1,9 +1,9 @@
 ---
-name: commit-message-helper
-description: Helps write Git commit messages following the Conventional Commits specification. Use this skill when the user asks to commit changes, write commit messages, or mentions git commits.
+name: commit
+description: Git commit with messages following the Conventional Commits specification. Use this skill when the user asks to commit changes, write commit messages, or mentions git commits.
 ---
 
-# Commit Message Helper
+# Commit
 
 When writing commit messages, follow these rules:
 
