@@ -1,6 +1,8 @@
 return {
     {
 	'nvim-treesitter/nvim-treesitter',
+        branch = "main",
+        lazy = false,
 	build = ':TSUpdate',
 	opts = {
 	    ensure_installed = {
@@ -32,7 +34,7 @@ return {
 	    },
 	},
         config = function(_, opts)
-            require('nvim-treesitter.configs').setup(opts)
+            require('nvim-treesitter').setup(opts)
 
             vim.o.foldmethod = 'expr'
             vim.o.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
