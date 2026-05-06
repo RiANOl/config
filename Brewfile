@@ -54,11 +54,11 @@ mas "Flighty", id: 1358823008
 mas "Home Assistant", id: 1099568401
 mas "iA Writer", id: 775737590
 mas "iStat Menus", id: 6499559693
-mas "Keynote", id: 409183694
+mas "Keynote", id: 361285480
 mas "LINE", id: 539883307
 mas "Money Pro", id: 972572731
-mas "Numbers", id: 409203825
-mas "Pages", id: 409201541
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
 mas "Slack", id: 803453959
 mas "Telegram", id: 747648890
 mas "The Unarchiver", id: 425424353
