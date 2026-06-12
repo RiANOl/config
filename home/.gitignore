@@ -8,3 +8,5 @@ __MACOSX
 .DS_Store*
 ehthumbs.db
 Thumbs.db
+
+**/.claude/settings.local.json
