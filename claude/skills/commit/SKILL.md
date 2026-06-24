@@ -51,4 +51,4 @@ updated stuff
 
 Before committing, run the validation script to check the format:
 
-python scripts/validate_commit.py "your commit message"
+`python3 ${CLAUDE_SKILL_DIR}/scripts/validate_commit.py "your commit message"`
