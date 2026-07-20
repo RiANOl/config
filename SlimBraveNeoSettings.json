@@ -26,7 +26,6 @@
         "BraveWebDiscoveryEnabled": false,
         "BraveSpeedreaderEnabled": false,
         "TorDisabled": true,
-        "SyncDisabled": true,
         "EmailAliasesEnabled": false,
         "ShoppingListEnabled": false,
         "TranslateEnabled": false,
