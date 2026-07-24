@@ -22,7 +22,8 @@
   "enableWorkflows": true,
   "statusLine": {
     "type": "command",
-    "command": "bash \"$HOME/.claude/statusline.sh\""
+    "command": "oh-my-posh claude --config \"$HOME/.config/oh-my-posh/claude.yaml\"",
+    "padding": 0
   },
   "enabledPlugins": {
     "gopls-lsp@claude-plugins-official": true
