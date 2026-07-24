@@ -1,6 +1,13 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json
+version: 4
+async: true
+shell_integration: true
+enable_cursor_positioning: true
 final_space: true
-version: 3
+
+terminal_features:
+  progress:
+    - ghostty
 
 console_title_template: "{{ .PWD }}"
 
