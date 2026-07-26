@@ -51,6 +51,7 @@ source ${ZIM_HOME}/init.zsh
 
 HISTORY_SUBSTRING_SEARCH_HIGHLIGHT_FOUND='fg=12,bold'
 HISTORY_SUBSTRING_SEARCH_HIGHLIGHT_NOT_FOUND='fg=1,bold'
+HISTORY_SUBSTRING_SEARCH_FUZZY=true
 
 if type terraform &> /dev/null; then
     autoload -U +X bashcompinit && bashcompinit
