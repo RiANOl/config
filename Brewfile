@@ -1,4 +1,5 @@
-tap "hashicorp/tap"
+tap "hashicorp/tap", trusted: true
+tap "terraform-linters/tap", trusted: true
 brew "aria2"
 brew "ast-grep"
 brew "aws-vault"
@@ -27,7 +28,6 @@ brew "pyenv"
 brew "rbenv"
 brew "ripgrep"
 brew "rtk"
-brew "tflint"
 brew "xh"
 brew "yazi"
 brew "yq"
@@ -47,6 +47,7 @@ cask "iina"
 cask "karabiner-elements"
 cask "proton-mail"
 cask "protonvpn"
+cask "terraform-linters/tap/tflint"
 cask "wifiman"
 mas "Dictionaries", id: 1380563956
 mas "Fantastical", id: 975937182
