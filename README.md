@@ -47,3 +47,13 @@ To pull the latest configuration changes:
 - **Modular Structure**: Organized configuration files by category
 - **Zsh Integration**: Includes Zim framework setup for enhanced shell experience
 - **Error Handling**: Scripts include proper error handling and safety checks
+
+## Brave Privacy Settings
+
+Apply `SlimBraveNeoSettings.json` with the [SlimBrave-Neo](https://github.com/ChaoticSi1ence/SlimBrave-Neo) installer:
+
+```zsh
+sudo python3 slimbrave-mac.py --import "./SlimBraveNeoSettings.json" --persist on
+```
+
+`--persist on` installs the settings as a Configuration Profile (System Settings → General → Device Management) so they survive macOS 13+ policy resets. Verify at `brave://policy` after restarting Brave.
