@@ -31,5 +31,6 @@
   "alwaysThinkingEnabled": true,
   "tui": "fullscreen",
   "editorMode": "normal",
-  "inputNeededNotifEnabled": true
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true
 }
