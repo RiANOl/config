@@ -2,3 +2,5 @@ Brewfile.lock.json
 lazy-lock.json
 config.kdl.bak
 .claude/
+claude/skills/synced/
+claude/skills/.trash/
