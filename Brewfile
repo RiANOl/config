@@ -48,6 +48,7 @@ cask "iina"
 cask "karabiner-elements"
 cask "proton-mail"
 cask "protonvpn"
+cask "rex-app"
 cask "terraform-linters/tap/tflint"
 cask "wifiman"
 mas "Dictionaries", id: 1380563956
