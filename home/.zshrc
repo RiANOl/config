@@ -112,7 +112,7 @@ fi
 # Functions
 if type ruby &> /dev/null; then
     function yaml2json () {
-        ruby -ryaml -rjson -e "puts JSON.pretty_generate(YAML.load_file('$1'))"
+        ruby -ryaml -rjson -e 'puts JSON.pretty_generate(YAML.load_file(ARGV[0]))' -- "$1"
     }
 fi
 
