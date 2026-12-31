@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# usage: aws-op-sts <1password-item> [vault] [1password-account]
+set -euo pipefail
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+
+# 1Password item field label
+L_KEY="access key id"
+L_SECRET="secret access key"
+L_MFA="mfa arn"
+L_OTP="one-time password"
+
+item=${1:?usage: aws-op-sts <1password-item> [vault] [1password-account]}
+vault=${2:-AWS}
+account=${3:-${OP_ACCOUNT:-}}
+
+json=$(op item get "$item" --vault "$vault" ${account:+--account "$account"} --format json)
+
+# get <label> <value|totp>
+get() {
+  jq -er --arg l "$1" --arg k "$2" \
+    'first(.fields[] | select(.label == $l) | .[$k] // empty)' <<<"$json" ||
+    { echo "aws-op-sts: '$item' lack fields '$1' ($2)" >&2; return 1; }
+}
+
+key=$(get "$L_KEY" value)
+secret=$(get "$L_SECRET" value)
+mfa=$(get "$L_MFA" value)
+otp=$(get "$L_OTP" totp)
+
+unset AWS_PROFILE AWS_DEFAULT_PROFILE AWS_SESSION_TOKEN
+AWS_ACCESS_KEY_ID=$key AWS_SECRET_ACCESS_KEY=$secret \
+  aws sts get-session-token \
+    --serial-number "$mfa" \
+    --token-code "$otp" \
+    --duration-seconds "${AWS_OP_DURATION:-43200}" \
+    --output json |
+  jq '{Version: 1} + .Credentials'

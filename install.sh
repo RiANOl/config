@@ -61,6 +61,22 @@ setup_claude() {
     fi
 }
 
+setup_bin() {
+    mkdir -p "$HOME/.local/bin"
+
+    if [[ ! -L "$HOME/.local/.bin" ]]; then
+        ln -s "$BASE_DIR/bin" "$HOME/.local/.bin"
+    fi
+
+    if [[ -d "$HOME/.local/.bin" ]]; then
+        for file in "$HOME/.local/.bin"/*; do
+            [[ -e "$file" ]] || continue
+            local filename="$(basename "$file")"
+            create_symlink "../.bin/$filename" "$HOME/.local/bin/$filename"
+        done
+    fi
+}
+
 setup_zim() {
     if [[ ! -e "$ZIM_HOME/zimfw.zsh" ]]; then
         curl -fsSL --create-dirs -o "$ZIM_HOME/zimfw.zsh" \
@@ -83,6 +99,9 @@ main() {
 
     echo "Setting up Claude configs..."
     setup_claude
+
+    echo "Setting up bin scripts..."
+    setup_bin
 
     echo "Setting up Zim framework..."
     setup_zim

@@ -10,6 +10,7 @@ This repository contains configuration files and setup scripts for a complete de
 
 - `home/` - Dotfiles for the home directory
 - `config/` - Application-specific configuration files
+- `bin/` - Personal scripts, linked into `~/.local/bin`
 - `Brewfile` - Homebrew package definitions
 - `install.sh` - Initial setup script for symlinking configurations
 - `update.sh` - Script to update this repository
@@ -25,6 +26,7 @@ Run the installation script to set up symlinks to your configuration files:
 This will:
 - Create symlinks for home directory dotfiles
 - Set up application configs in `~/.config/`
+- Link scripts into `~/.local/bin/`
 - Install and configure Zim framework for zsh
 
 To install Homebrew packages:
